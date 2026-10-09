@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>像瘋子的發明家｜黃國彰</title>
+<meta name="description" content="黃國彰，台南歸仁的發明人。十多年來在台灣、中國、美國、日本、德國、加拿大、菲律賓布局能源專利，把風、水、浪、洋流變成電。本頁整理他公開的專利資料。">
+<meta property="og:title" content="像瘋子的發明家｜黃國彰">
+<meta property="og:description" content="把風、水、浪、洋流都當成還沒接上的電廠。167 項專利登記，一位把大自然的流動畫成專利的發明人。">
+<meta property="og:image" content="assets/hero-v3.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=Noto+Sans+TC:wght@400;500;700&family=LXGW+WenKai+TC&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3ecdf; --paper-2:#ebe2d1; --paper-3:#e2d7c2;
+  --ink:#15213b; --ink-2:#3d4a66; --ink-3:#6b7590;
+  --rule:rgba(21,33,59,.16); --rule-2:rgba(21,33,59,.32);
+  --red:#c63a1c; --red-ink:#a52e14;
+  --night:#101828; --night-2:#1a2438; --on-night:#efe7d8; --on-night-2:#a9b1c4;
+  --serif:"Noto Serif TC","Songti TC",serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --hand:"LXGW WenKai TC","Kaiti TC",serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --wrap:1200px; --gut:clamp(20px,4vw,48px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.8;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(21,33,59,.035) 1px,transparent 1px);background-size:4px 4px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.mono{font-family:var(--mono);letter-spacing:.02em}
+.hand{font-family:var(--hand)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:50;background:rgba(243,236,223,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;align-items:center;gap:24px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-weight:900;font-size:18px;letter-spacing:.04em}
+.brand svg{width:28px;height:28px}
+#rotor{transform-box:view-box;transform-origin:20px 20px}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{display:block;padding:8px 12px;text-decoration:none;font-size:15px;color:var(--ink-2);border-radius:4px}
+.nav ul a:hover{color:var(--ink);background:var(--paper-2)}
+.nav .cta-mini{margin-left:8px;padding:8px 16px;background:var(--ink);color:var(--paper);text-decoration:none;font-size:15px;font-weight:500;border-radius:3px}
+.nav .cta-mini:hover{background:var(--red)}
+@media (max-width:860px){.nav ul{display:none}.nav .cta-mini{margin-left:auto}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:stretch;overflow:hidden;border-bottom:1px solid var(--rule-2)}
+.hero-img{position:absolute;inset:0;background:url(assets/hero-v3.jpg) 70% 50%/cover no-repeat}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--paper) 0%,rgba(243,236,223,.95) 34%,rgba(243,236,223,.55) 50%,rgba(243,236,223,0) 66%)}
+.hero .wrap{position:relative;width:100%;display:grid;grid-template-columns:minmax(0,640px) 1fr;align-items:center;padding-top:72px;padding-bottom:110px}
+.fig{font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--ink-2);text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.fig::before{content:"";width:36px;height:1px;background:var(--ink-2)}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(56px,9.4vw,132px);line-height:1.02;letter-spacing:-.01em;margin:22px 0 0}
+.hero h1 .mad{color:var(--red);position:relative;display:inline-block}
+.hero h1 .mad::after{content:"";position:absolute;left:-4%;right:-4%;bottom:-.04em;height:.09em;background:var(--red);transform:rotate(-2deg);opacity:.85}
+.hero .who{font-family:var(--serif);font-size:clamp(22px,2.4vw,30px);font-weight:700;margin:26px 0 8px;letter-spacing:.06em}
+.hero .lede{font-size:clamp(17px,1.45vw,20px);line-height:1.85;color:var(--ink-2);max-width:25em;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;font-size:16px;font-weight:700;text-decoration:none;border-radius:3px;border:1.5px solid var(--ink);transition:background .15s,color .15s,transform .15s}
+.btn-primary{background:var(--red);border-color:var(--red);color:#fff}
+.btn-primary:hover{background:var(--red-ink);border-color:var(--red-ink)}
+.btn-ghost{color:var(--ink);background:rgba(243,236,223,.6)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.btn:active{transform:translateY(1px)}
+.callout{position:absolute;font-family:var(--hand);font-size:15px;color:var(--ink);display:flex;align-items:center;gap:8px;white-space:nowrap;pointer-events:none}
+.callout em{font-style:normal;background:rgba(243,236,223,.92);padding:2px 8px;border-radius:2px}
+.callout b{font-family:var(--mono);font-weight:500;font-size:12px;border:1px solid var(--ink);border-radius:50%;width:26px;height:26px;display:grid;place-items:center;background:var(--paper)}
+.callout i{display:block;width:44px;height:1px;background:var(--ink)}
+@media (max-width:980px){
+  .hero{min-height:auto}
+  .hero-img{position:relative;height:56vw;background-position:72% 50%}
+  .hero-img::after{background:linear-gradient(0deg,var(--paper) 0%,rgba(243,236,223,0) 40%)}
+  .hero{flex-direction:column}
+  .hero .wrap{grid-template-columns:1fr;padding-top:8px;padding-bottom:48px}
+  .callout{display:none}
+}
+
+/* ---------- ledger strip ---------- */
+.ledger{background:var(--ink);color:var(--on-night)}
+.ledger .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.ledger div.cell{padding:30px 24px 28px;border-left:1px solid rgba(239,231,216,.14)}
+.ledger div.cell:first-child{border-left:0;padding-left:0}
+.ledger .n{font-family:var(--serif);font-weight:900;font-size:clamp(40px,4.6vw,60px);line-height:1;font-variant-numeric:tabular-nums}
+.ledger .n small{font-size:.4em;font-weight:700;margin-left:4px}
+.ledger .l{margin-top:10px;font-size:14px;line-height:1.6;color:var(--on-night-2)}
+.ledger .src{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:rgba(169,177,196,.7);margin-top:6px}
+@media (max-width:760px){.ledger .wrap{grid-template-columns:1fr 1fr}.ledger div.cell{padding:22px 16px}.ledger div.cell:nth-child(3){border-left:0;padding-left:0}.ledger div.cell:nth-child(n+3){border-top:1px solid rgba(239,231,216,.14)}}
+
+/* ---------- generic section ---------- */
+section{position:relative}
+.sec{padding:clamp(80px,11vw,150px) 0}
+.sec-head{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:start;margin-bottom:56px}
+.sec-no{font-family:var(--mono);font-size:13px;letter-spacing:.12em;color:var(--red);padding-top:14px;border-top:2px solid var(--red)}
+.sec-head h2{font-family:var(--serif);font-weight:900;font-size:clamp(36px,5vw,64px);line-height:1.15;margin:0;letter-spacing:.01em}
+.sec-head p{margin:18px 0 0;max-width:38em;color:var(--ink-2);font-size:18px}
+@media (max-width:760px){.sec-head{grid-template-columns:1fr;gap:14px}.sec-no{width:80px}}
+
+/* ---------- understand (night) ---------- */
+.night{background:var(--night);color:var(--on-night);overflow:hidden}
+.night .sec-head p{color:var(--on-night-2)}
+.night .sec-no{color:#f0784f;border-color:#f0784f}
+.giant{position:absolute;right:-4vw;top:40px;font-family:var(--serif);font-weight:900;font-size:min(46vw,620px);line-height:.9;color:transparent;-webkit-text-stroke:1.5px rgba(239,231,216,.12);pointer-events:none;user-select:none}
+.lenses{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(239,231,216,.2);position:relative}
+.lens{padding:36px 32px 8px 0}
+.lens + .lens{padding-left:32px;border-left:1px solid rgba(239,231,216,.2)}
+.lens .k{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:#f0784f}
+.lens h3{font-family:var(--serif);font-size:26px;line-height:1.35;margin:12px 0 14px;font-weight:700}
+.lens p{margin:0;color:var(--on-night-2);font-size:16px;line-height:1.85}
+.quote{margin:90px 0 0;padding:0;max-width:980px;position:relative}
+.quote p{font-family:var(--serif);font-weight:700;font-size:clamp(28px,3.6vw,46px);line-height:1.45;margin:0}
+.quote p em{font-style:normal;color:#f0784f}
+.quote footer{margin-top:20px;font-family:var(--hand);font-size:18px;color:var(--on-night-2)}
+@media (max-width:860px){.lenses{grid-template-columns:1fr}.lens,.lens+.lens{padding:28px 0;border-left:0;border-top:1px solid rgba(239,231,216,.2)}.lens:first-child{border-top:0}}
+
+/* ---------- life / timeline ---------- */
+.life-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,90px);align-items:start}
+.life-photo{position:sticky;top:90px}
+.life-photo figure{margin:0;border:1px solid var(--rule-2);padding:10px;background:var(--paper-2);transform:rotate(-1.2deg)}
+.life-photo figcaption{font-family:var(--hand);font-size:15px;color:var(--ink-2);padding:12px 4px 2px;line-height:1.6}
+.note{margin-top:26px;font-size:14.5px;line-height:1.75;color:var(--ink-2);border:1px dashed var(--rule-2);padding:16px 18px;background:rgba(255,255,255,.25)}
+.note strong{color:var(--ink)}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:94px;top:8px;bottom:8px;width:1px;background:var(--rule-2)}
+.tl li{display:grid;grid-template-columns:94px 1fr;gap:0;padding:0 0 42px}
+.tl .yr{font-family:var(--serif);font-weight:900;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums;padding-right:18px}
+.tl .body{position:relative;padding-left:30px}
+.tl .body::before{content:"";position:absolute;left:-5px;top:12px;width:9px;height:9px;border-radius:50%;background:var(--paper);border:1.5px solid var(--ink)}
+.tl li.key .body::before{background:var(--red);border-color:var(--red)}
+.tl h3{margin:0 0 6px;font-size:19px;line-height:1.5;font-weight:700}
+.tl p{margin:0;color:var(--ink-2);font-size:16px;line-height:1.8}
+.tag{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.06em;padding:1px 7px;border:1px solid var(--rule-2);border-radius:2px;color:var(--ink-2);margin:8px 6px 0 0;vertical-align:middle}
+.tag.warn{border-style:dashed}
+@media (max-width:900px){.life-grid{grid-template-columns:1fr}.life-photo{position:static;max-width:520px}}
+@media (max-width:520px){.tl::before{left:64px}.tl li{grid-template-columns:64px 1fr}.tl .yr{font-size:22px}}
+
+/* ---------- fields (domains) ---------- */
+.fields{background:var(--paper-2);border-top:1px solid var(--rule-2);border-bottom:1px solid var(--rule-2)}
+.field-list{border-top:2px solid var(--ink)}
+.field{display:grid;grid-template-columns:110px minmax(0,1.1fr) minmax(0,1.6fr) 150px;gap:32px;padding:38px 0;border-bottom:1px solid var(--rule-2);align-items:start}
+.field .glyph{font-family:var(--serif);font-weight:900;font-size:76px;line-height:.9}
+.field .glyph span{display:block;font-family:var(--mono);font-weight:400;font-size:11px;letter-spacing:.12em;color:var(--ink-3);margin-top:12px}
+.field h3{font-family:var(--serif);font-size:25px;line-height:1.4;margin:0 0 10px;font-weight:700}
+.field .plain{margin:0;color:var(--ink-2);font-size:16px}
+.field dl{margin:0;display:grid;grid-template-columns:72px 1fr;gap:10px 14px;font-size:15.5px;line-height:1.75}
+.field dt{font-weight:700;color:var(--ink);font-size:13px;letter-spacing:.08em;padding-top:3px}
+.field dd{margin:0;color:var(--ink-2)}
+.field .count{text-align:right}
+.field .count .num{font-family:var(--serif);font-weight:900;font-size:48px;line-height:1;font-variant-numeric:tabular-nums}
+.field .count .cap{font-size:13px;color:var(--ink-3);margin-top:4px}
+.field .count button{margin-top:14px;font:inherit;font-size:14px;background:none;border:0;border-bottom:1px solid var(--ink);padding:2px 0;cursor:pointer;color:var(--ink)}
+.field .count button:hover{color:var(--red);border-color:var(--red)}
+.sdg{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.sdg span{font-family:var(--mono);font-size:11px;padding:2px 8px;background:var(--ink);color:var(--paper);border-radius:2px;letter-spacing:.04em}
+@media (max-width:1000px){.field{grid-template-columns:80px 1fr;gap:18px 22px}.field .glyph{font-size:56px;grid-row:span 3}.field .count{text-align:left;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.field .count .num{font-size:34px}.field .count button{margin:0 0 0 auto}}
+@media (max-width:520px){.field{grid-template-columns:1fr}.field .glyph{grid-row:auto}.field dl{grid-template-columns:1fr;gap:2px}.field dt{padding-top:10px}}
+
+/* ---------- archive (patent explorer) ---------- */
+.archive-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:22px}
+.chip{font:inherit;font-size:14.5px;min-height:40px;padding:0 16px;border:1px solid var(--rule-2);background:transparent;color:var(--ink);border-radius:999px;cursor:pointer;transition:background .15s,color .15s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip .c{font-family:var(--mono);font-size:12px;opacity:.7;margin-left:6px}
+.archive-bar .meta{margin-left:auto;font-family:var(--mono);font-size:13px;color:var(--ink-3)}
+.ptable{width:100%;border-collapse:collapse;font-size:15.5px}
+.ptable th{text-align:left;font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.1em;color:var(--ink-3);padding:12px 12px 12px 0;border-bottom:2px solid var(--ink)}
+.ptable td{padding:14px 12px 14px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.ptable tr:hover td{background:rgba(255,255,255,.3)}
+.ptable .d{font-family:var(--mono);font-size:13.5px;white-space:nowrap;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.ptable .t{font-weight:700}
+.ptable .dom{font-size:13px;color:var(--ink-2);white-space:nowrap}
+.cc{display:inline-block;font-family:var(--mono);font-size:11px;padding:0 5px;margin:0 4px 4px 0;border:1px solid var(--rule-2);border-radius:2px;line-height:1.7}
+.ids{font-family:var(--mono);font-size:12px;line-height:1.9}
+.ids a{color:var(--ink-2);text-decoration:none;border-bottom:1px dotted var(--ink-3);margin-right:8px;white-space:nowrap}
+.ids a:hover{color:var(--red);border-color:var(--red)}
+.table-wrap{max-height:720px;overflow:auto;border-bottom:1px solid var(--rule-2)}
+.table-wrap thead th{position:sticky;top:0;background:var(--paper)}
+.archive-note{margin-top:18px;font-size:14px;color:var(--ink-3);line-height:1.7}
+@media (max-width:760px){.ptable .hide-s{display:none}}
+
+/* ---------- impact / jobs ---------- */
+.impact-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:28px}
+.big-claim{grid-column:1/8;font-family:var(--serif);font-weight:900;font-size:clamp(34px,4.6vw,58px);line-height:1.3;margin:0}
+.big-claim mark{background:none;color:var(--red);}
+.impact-side{grid-column:9/13;align-self:end;font-size:16px;color:var(--ink-2);border-left:2px solid var(--ink);padding-left:22px}
+.impact-side .stat{font-family:var(--serif);font-weight:900;font-size:44px;color:var(--ink);line-height:1.1}
+.impact-side cite{display:block;font-style:normal;font-family:var(--mono);font-size:11.5px;color:var(--ink-3);margin-top:8px;line-height:1.6}
+.chain{grid-column:1/13;margin-top:70px;display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--rule-2);background:rgba(255,255,255,.22)}
+.chain div{padding:26px 22px 28px;border-left:1px solid var(--rule-2);position:relative}
+.chain div:first-child{border-left:0}
+.chain .step{font-family:var(--mono);font-size:12px;color:var(--red);letter-spacing:.1em}
+.chain h4{margin:10px 0 8px;font-family:var(--serif);font-size:21px}
+.chain p{margin:0;font-size:14.5px;line-height:1.75;color:var(--ink-2)}
+.chain div:not(:last-child)::after{content:"→";position:absolute;right:-9px;top:24px;background:var(--paper);font-family:var(--mono);font-size:14px;color:var(--ink-3);padding:0 2px}
+.vision-note{grid-column:1/13;font-size:14px;color:var(--ink-3);margin-top:14px}
+@media (max-width:980px){.big-claim,.impact-side{grid-column:1/13}.impact-side{align-self:start}.chain{grid-template-columns:1fr 1fr}.chain div{border-top:1px solid var(--rule-2)}.chain div::after{display:none}}
+@media (max-width:560px){.chain{grid-template-columns:1fr}.chain div{border-left:0}}
+
+
+/* ---------- plan teaser ---------- */
+.plan{background:var(--night);color:var(--on-night);overflow:hidden}
+.plan .sec-no{color:#f0784f;border-color:#f0784f}
+.plan .sec-head p{color:var(--on-night-2)}
+.plan h2 em{font-style:normal;color:#f0784f}
+.plan-grid{display:grid;grid-template-columns:6fr 6fr;gap:clamp(28px,5vw,64px);align-items:center}
+.plan-fig{background:var(--paper);padding:10px;margin:0}
+.plan-fig figcaption{font-family:var(--mono);font-size:11px;color:var(--ink-3);padding:8px 2px 0;letter-spacing:.06em}
+.plan-kpi{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(239,231,216,.2)}
+.plan-kpi div{padding:18px 16px 18px 0;border-bottom:1px solid rgba(239,231,216,.2)}
+.plan-kpi b{display:block;font-family:var(--serif);font-weight:900;font-size:clamp(28px,3vw,40px);line-height:1.1}
+.plan-kpi b.hot{color:#f0784f}
+.plan-kpi span{font-size:14px;color:var(--on-night-2);line-height:1.6}
+.plan-steps{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;counter-reset:ps}
+.plan-steps li{border-top:2px solid var(--on-night-2);padding-top:10px;font-size:14px;line-height:1.5;color:var(--on-night-2)}
+.plan-steps li:first-child{border-color:#f0784f;color:var(--on-night)}
+.plan-steps li::before{counter-increment:ps;content:"0" counter(ps);display:block;font-family:var(--mono);font-size:11px;color:#f0784f;margin-bottom:2px}
+.plan .btn-ghost{color:var(--on-night);border-color:var(--on-night);background:transparent}
+.plan .btn-ghost:hover{background:var(--on-night);color:var(--ink)}
+@media (max-width:900px){.plan-grid{grid-template-columns:1fr}.plan-steps{grid-template-columns:1fr 1fr}}
+
+/* ---------- press / awards ---------- */
+.press{border-top:1px solid var(--rule-2)}
+.press-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px)}
+.press-col h3{font-family:var(--serif);font-size:28px;margin:0 0 6px}
+.press-col > p{margin:0 0 22px;color:var(--ink-2);font-size:15.5px}
+.slot{border:1.5px dashed var(--rule-2);padding:22px 22px 20px;margin-bottom:14px;display:grid;grid-template-columns:62px 1fr;gap:16px;align-items:start;background:repeating-linear-gradient(-45deg,transparent 0 10px,rgba(21,33,59,.025) 10px 11px)}
+.slot .mk{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-right:1px solid var(--rule-2);padding-right:10px;line-height:1.6}
+.slot .ln{height:12px;background:var(--rule);border-radius:2px;margin:4px 0 10px}
+.slot .ln.s{width:46%}.slot .ln.m{width:72%}
+.slot .hint{font-family:var(--hand);font-size:15.5px;color:var(--ink-2);margin:0}
+.press-ask{margin-top:24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:15.5px}
+.press-ask a{font-weight:700;color:var(--red);text-underline-offset:4px}
+@media (max-width:860px){.press-grid{grid-template-columns:1fr}}
+
+/* ---------- call to action ---------- */
+.call{background:var(--ink);color:var(--on-night)}
+.call .sec-no{color:#f0784f;border-color:#f0784f}
+.call .sec-head p{color:var(--on-night-2)}
+.call h2 em{font-style:normal;color:#f0784f}
+.asks{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ask{border:1px solid rgba(239,231,216,.22);padding:30px 28px 32px;background:var(--night-2)}
+.ask .k{font-family:var(--serif);font-weight:900;font-size:46px;line-height:1;color:var(--on-night)}
+.ask h3{font-size:20px;margin:16px 0 12px}
+.ask ul{margin:0;padding:0;list-style:none;color:var(--on-night-2);font-size:15.5px;line-height:1.7}
+.ask li{padding:8px 0;border-top:1px solid rgba(239,231,216,.1)}
+.ask li:first-child{border-top:0}
+.join{margin-top:64px;display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:start}
+.company{border-top:2px solid #f0784f;padding-top:22px}
+.company h3{font-family:var(--serif);font-size:26px;margin:0 0 16px}
+.company dl{margin:0;display:grid;grid-template-columns:96px 1fr;gap:10px 16px;font-size:15.5px;line-height:1.7}
+.company dt{color:var(--on-night-2);font-size:13.5px;padding-top:2px}
+.company dd{margin:0}
+.company .src{margin-top:18px;font-size:12.5px;color:var(--on-night-2);font-family:var(--mono);line-height:1.7}
+form.f{background:var(--paper);color:var(--ink);padding:clamp(24px,3.5vw,40px);border-radius:2px}
+form.f h3{font-family:var(--serif);font-size:26px;margin:0 0 6px}
+form.f > p{margin:0 0 22px;color:var(--ink-2);font-size:15px}
+fieldset{border:0;margin:0 0 20px;padding:0}
+legend{font-weight:700;font-size:15px;margin-bottom:10px}
+.roles{display:flex;flex-wrap:wrap;gap:8px}
+.roles label{position:relative}
+.roles input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.roles span{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border:1px solid var(--rule-2);border-radius:999px;font-size:15px;cursor:pointer;transition:background .15s}
+.roles input:checked + span{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.roles input:focus-visible + span{outline:2px solid var(--red);outline-offset:2px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fld{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.fld label{font-weight:700;font-size:15px}
+.fld input,.fld textarea{font:inherit;font-size:16px;padding:11px 13px;border:1px solid var(--rule-2);background:#fbf8f2;border-radius:2px;color:var(--ink)}
+.fld input:focus,.fld textarea:focus{outline:2px solid var(--ink);outline-offset:0;border-color:var(--ink)}
+.fld input:user-invalid{border-color:var(--red)}
+.err{color:var(--red-ink);font-size:13.5px;min-height:1em}
+.f .submit{width:100%;justify-content:center;cursor:pointer;font-family:inherit}
+.f .status{margin-top:14px;font-size:14.5px;line-height:1.7}
+.f .status.ok{background:#e6efe4;border-left:3px solid #3c7a46;padding:12px 14px}
+@media (max-width:900px){.asks{grid-template-columns:1fr}.join{grid-template-columns:1fr}}
+@media (max-width:520px){.row2{grid-template-columns:1fr}}
+
+/* ---------- footer ---------- */
+footer.site{padding:56px 0 64px;font-size:14px;color:var(--ink-2);border-top:1px solid var(--rule-2)}
+footer.site .wrap{display:grid;grid-template-columns:1.2fr 2fr;gap:40px}
+footer.site h4{font-family:var(--serif);font-size:22px;margin:0 0 6px;color:var(--ink)}
+footer.site ol{margin:0;padding-left:1.2em;line-height:1.9}
+footer.site a{color:var(--ink-2)}
+@media (max-width:760px){footer.site .wrap{grid-template-columns:1fr}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="回到頁首">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="19" fill="none" stroke="#15213b" stroke-width="1.5"/>
+        <g id="rotor">
+          <path d="M20 20 C20 10 26 6 31 8 C27 12 24 16 20 20Z" fill="#c63a1c"/>
+          <path d="M20 20 C11.3 25 10.8 32 14.4 35.6 C16 30.4 18 25.4 20 20Z" fill="#15213b"/>
+          <path d="M20 20 C28.7 25 35 22 35.6 17 C30.4 18.4 25.2 19.4 20 20Z" fill="#15213b"/>
+        </g>
+        <circle cx="20" cy="20" r="2.4" fill="#f3ecdf" stroke="#15213b" stroke-width="1.2"/>
+      </svg>
+      黃國彰
+    </a>
+    <nav aria-label="主選單">
+      <ul>
+        <li><a href="#understand">如何理解他</a></li>
+        <li><a href="#life">生平</a></li>
+        <li><a href="#fields">發明能改變什麼</a></li>
+        <li><a href="#archive">專利檔案</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h1">
+  <div class="hero-img" role="img" aria-label="專利圖風格插畫：南台灣海岸邊一座高聳細長的戶外垂直軸風力機，依發明人實體模型繪製——中央主軸以放射橫臂掛著格狀框架葉片，外圈紫色、內圈黃色布面，外覆透明面板，立在細長支柱上，底座旁站著一個人作為比例；遠方海上有波浪發電船，海面下是洋流葉輪的剖面。"></div>
+  <span class="callout" style="left:76%;top:21%"><i></i><b>10</b><em>布面格柵葉片・碳纖維框架</em></span>
+  <span class="callout" style="left:80%;top:62%"><i></i><b>20</b><em>波浪發電船</em></span>
+  <span class="callout" style="left:84%;top:79%"><i></i><b>30</b><em>洋流葉輪</em></span>
+  <div class="wrap">
+    <div>
+      <div class="fig">FIG. 1 — 一位住在台南歸仁的發明人</div>
+      <h1 id="h1">像<span class="mad">瘋子</span>的<br>發明家</h1>
+      <p class="who">黃國彰</p>
+      <p class="lede">別人說風太小、浪太亂、水庫太髒。他說：那些都是還沒接上的電。十多年來，他把風、河水、海浪、洋流、甚至工廠排出去的廢風，一項一項畫成專利。</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="#understand">認識這位發明人 <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#archive">查看專利檔案</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ledger" aria-label="關鍵數字">
+  <div class="wrap">
+    <div class="cell"><div class="n">167<small>項</small></div><div class="l">在經濟部智慧財產局全球專利檢索系統中的登記資料</div><div class="src">來源：TIPO GPSS</div></div>
+    <div class="cell"><div class="n">7<small>個國家／地區</small></div><div class="l">台灣、中國、美國、日本、德國、加拿大、菲律賓都有他的專利申請</div><div class="src">來源：Google Patents 彙整</div></div>
+    <div class="cell"><div class="n">43<small>個技術家族</small></div><div class="l">2014 年起陸續提出，同一個點子常同時在多國申請</div><div class="src">本頁依優先權日歸併</div></div>
+    <div class="cell"><div class="n">2018</div><div class="l">在台南歸仁創立「台海風電股份有限公司」，把專利走向產品</div><div class="src">來源：商工登記公示資料</div></div>
+  </div>
+</div>
+
+<!-- 01 understand -->
+<section class="night sec" id="understand" aria-labelledby="h-und">
+  <div class="giant" aria-hidden="true">瘋</div>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-no">01 / 如何理解</div>
+      <div>
+        <h2 id="h-und">我們要怎麼理解<br>一個「像瘋子」的人？</h2>
+        <p>167 項登記、七個國家布局，主題幾乎全繞著同一件事打轉：從大自然的「流動」裡取電。要看懂他，可以從三個角度切入。</p>
+      </div>
+    </div>
+    <div class="lenses">
+      <article class="lens rv">
+        <div class="k">角度 一 · 執著</div>
+        <h3>他不是做一台風機，<br>是在找一整套方法</h3>
+        <p>他的專利裡，同一個問題會反覆出現：怎麼讓葉片在弱風也轉得動、在強風下不被吹壞？集風板、葉杯陣列、會自己開闔的格柵葉片、可以升降避颱的塔架，一改再改。這種反覆，正是發明家和空想家的差別。</p>
+      </article>
+      <article class="lens rv">
+        <div class="k">角度 二 · 跨界</div>
+        <h3>風、水、浪、洋流、淤泥，<br>他都當成一回事</h3>
+        <p>在他眼裡，空氣和水都是「流體」。所以同一種葉片原理，可以裝在屋頂、灌溉渠、海上浮台，甚至用來攪動水庫底部的淤泥。一般工程師守著一個領域；他一個人橫跨了好幾個產業。</p>
+      </article>
+      <article class="lens rv">
+        <div class="k">角度 三 · 方向</div>
+        <h3>小型、分散、在地：<br>讓電長在需要的地方</h3>
+        <p>他的設計大多不是巨型電廠，而是可以放在屋頂、魚塭、水圳、工廠排風口、離島漁港的中小型設備。不用等國家級的大工程，每一個社區、每一座工廠，都可能自己發電。</p>
+      </article>
+    </div>
+    <blockquote class="quote rv">
+      <p>被叫做「瘋子」的人，往往只是<em>比所有人早十年</em>看見答案。<br>問題從來不是他夠不夠瘋，而是我們願不願意跟上。</p>
+      <footer>— 寫給第一次認識黃國彰的你</footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- 02 life -->
+<section class="sec" id="life" aria-labelledby="h-life">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-no">02 / 生平事蹟</div>
+      <div>
+        <h2 id="h-life">一張專利，一個年份，<br>拼出一個人的路</h2>
+        <p>發明家的日記，就是他的專利申請書。以下依公開的專利與公司登記資料整理，每一年他都在往前推一步。</p>
+      </div>
+    </div>
+    <div class="life-grid">
+      <div class="life-photo rv">
+        <figure>
+          <img src="assets/workshop.jpg" width="1400" height="1050" alt="堆滿手作葉片原型、導風板、浮體模型與工程圖的小型發明工作室，傍晚的光從捲門外照進來。">
+          <figcaption>示意插畫：一間堆滿原型的工作室。真正的發明，多半從這樣的角落開始。</figcaption>
+        </figure>
+        <p class="note"><strong>這一段還缺他自己的聲音。</strong>出生與求學、第一個發明的契機、最難熬的那幾年、被家人朋友說「瘋了」的那一刻——這些故事只有黃國彰本人能說。整理好後，會補進這條時間軸。</p>
+      </div>
+      <ol class="tl">
+        <li class="key rv"><div class="yr">2014</div><div class="body"><h3>爆發的一年：風、水、海一次出手</h3><p>5 月提出「風力葉片裝置」，7 月「流力葉片裝置」，10 月可在大浪時沉入水下避險的「水上作業平台」，11 月用風帆抵銷漂移的「洋流發電船」。而且同一年就同時向台灣、中國、美國、日本、加拿大申請。</p><span class="tag mono">US9835131B2</span><span class="tag mono">US9796459B2</span><span class="tag mono">JP2016068944A</span></div></li>
+        <li class="rv"><div class="yr">2015</div><div class="body"><h3>多層葉片風機、波浪發電、自己設計發電機</h3><p>從葉片延伸到整機：多層葉片式風力發電裝置、附導流殼的風機、波浪型發電裝置，以及發電機本體，並把申請帶到德國。</p><span class="tag mono">US20170138336A1</span><span class="tag mono">DE102016200450A1</span></div></li>
+        <li class="rv"><div class="yr">2016</div><div class="body"><h3>走進河川與水圳：小水力發電</h3><p>水力發電裝置、水位差發電裝置、流力葉片設備——不築大壩，也能讓流動的水發電。</p><span class="tag mono">US9797107B1</span><span class="tag mono">US10393087B2</span></div></li>
+        <li class="rv"><div class="yr">2017</div><div class="body"><h3>跨界：救水庫、做石墨烯、讓風機能升降</h3><p>「水庫分段減壓清淤設備」、「防砂流道系統」、「清淤攪拌裝置」對準台灣水庫淤積的老問題；同年還有立體石墨烯製造方法，以及颱風來時能降下來的風力發電設備（含菲律賓申請）。</p><span class="tag mono">US10233602B2</span><span class="tag mono">US11673105B2</span><span class="tag mono">PH12018000195A1</span></div></li>
+        <li class="key rv"><div class="yr">2018</div><div class="body"><h3>創立台海風電股份有限公司</h3><p>6 月 22 日於臺南市歸仁區核准設立，擔任董事長，營業項目包含能源技術服務、再生能源自用發電設備、研究發展服務、發電機械製造。同年提出用船隻當浮體的「波浪發電系統」與「集風裝置」。</p><span class="tag mono">統編 42916981</span><span class="tag mono">US11346319B2</span></div></li>
+        <li class="rv"><div class="yr">2019</div><div class="body"><h3>會「呼吸」的葉片</h3><p>格柵式葉片加上可開闔的小葉片：順風時關起來吃滿風，逆風時打開透風減少阻力，讓轉動效率更高。</p><span class="tag mono">TWI843726B</span><span class="tag mono">TWI793349B</span></div></li>
+        <li class="rv"><div class="yr">2020</div><div class="body"><h3>把工廠吹出去的廢風收回來</h3><p>「配置於排風口外的風力機結構」：冷卻塔、空調、廠房排風口本來就一直在吹風，他把這些被浪費的風再拿來發電。</p><span class="tag mono">TW202136641A</span><span class="tag mono">TWI861145B</span></div></li>
+        <li class="rv"><div class="yr">2021</div><div class="body"><h3>改良之葉輪彎道</h3><p>在葉輪缺口加裝凹面導流板，把穿過去的氣流再導回來推葉片。同步在台灣、中國、美國申請。</p><span class="tag mono">US20220260052A1</span></div></li>
+        <li class="key rv"><div class="yr">2022</div><div class="body"><h3>農電共生棚架、會飛的發電機、流力風箏</h3><p>棚頂裝太陽能板、再用反射裝置把陽光送到棚下的作物；用風箏般的飛行單元帶動發電機；把風箏原理用到水流裡。同年公司增資。</p><span class="tag mono">TW202338272A</span><span class="tag mono">TW202411530A</span><span class="tag mono">TW202417737A</span></div></li>
+        <li class="rv"><div class="yr">2025</div><div class="body"><h3>公司資本額變更</h3><p>6 月公司實收資本額由 382 萬增為 520 萬元。從 2014 年到現在，他的點子一項一項寫成了專利文件，持續累積中。</p><span class="tag mono">商工登記 114.06.10 變更</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 03 fields -->
+<section class="fields sec" id="fields" aria-labelledby="h-fields">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-no">03 / 改變世界</div>
+      <div>
+        <h2 id="h-fields">他的發明，<br>可以為地球做什麼？</h2>
+        <p>把專利翻成白話：每一個領域，它解決什麼問題、能幫到誰、對應聯合國永續發展目標（SDGs）的哪一項。</p>
+      </div>
+    </div>
+    <div class="field-list" id="fieldList"></div>
+  </div>
+</section>
+
+<!-- 04 archive -->
+<section class="sec" id="archive" aria-labelledby="h-arch">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-no">04 / 專利檔案</div>
+      <div>
+        <h2 id="h-arch">43 個技術家族，<br>115 份公開文件</h2>
+        <p>同一個發明在不同國家申請，會有不同的號碼，這裡把它們歸成一個「家族」。點擊號碼可以看到原始專利文件。</p>
+      </div>
+    </div>
+    <div class="archive-bar" role="group" aria-label="依領域篩選" id="chips"></div>
+    <div class="table-wrap" tabindex="0" aria-label="專利家族清單（可捲動）">
+      <table class="ptable">
+        <thead><tr><th scope="col">優先權日</th><th scope="col">發明名稱</th><th scope="col" class="hide-s">領域</th><th scope="col" class="hide-s">申請國</th><th scope="col">文件號碼</th></tr></thead>
+        <tbody id="ptbody"></tbody>
+      </table>
+    </div>
+    <p class="archive-note">資料說明：本表依 Google Patents 公開資料彙整，以申請人／發明人「黃國彰（Kuo-Chang Huang）」比對，並排除同名但屬其他公司的專利。智慧局 GPSS 系統中的 167 項登記，包含申請、公告、新型與設計等不同階段與類別的紀錄，數字以官方系統為準。各專利目前的有效狀態請以各國專利局查詢結果為準。</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <h4>像瘋子的發明家</h4>
+      <p>黃國彰公開資料展示頁。本頁內容僅依公開的專利與公司登記資料整理，若有錯漏，歡迎指正。</p>
+    </div>
+    <div>
+      <strong>資料來源</strong>
+      <ol>
+        <li>經濟部智慧財產局 全球專利檢索系統（GPSS）— 黃國彰相關登記 167 項</li>
+        <li>經濟部商工登記公示資料查詢服務 — 台海風電股份有限公司（統編 42916981）</li>
+        <li><a href="https://patents.google.com/?inventor=%E9%BB%83%E5%9C%8B%E5%BD%B0" rel="noopener" target="_blank">Google Patents</a> — 各國公開專利文件與摘要</li>
+      </ol>
+    </div>
+  </div>
+</footer>
+
+<script>
+const FAM = [{"y":"2014","d":"2014-05-20","t":"風力葉片裝置","c":"wind","ids":["CN105089927A","CN204082443U","US10724498B2","US20150337801A1","US20180051673A1"],"cc":["CN","US"]},{"y":"2014","d":"2014-07-02","t":"流力葉片裝置","c":"water","ids":["CN105317615A","TWI658204B","US9879651B2"],"cc":["CN","TW","US"]},{"y":"2014","d":"2014-10-01","t":"水上作業平台","c":"ocean","ids":["CN105480386A","CN105480386B","JP2016068944A","TWI653376B","US9796459B2"],"cc":["CN","JP","TW","US"]},{"y":"2014","d":"2014-11-11","t":"適用於洋流的發電裝置","c":"ocean","ids":["CA2911659A1","CN105587460A","CN105587460B","TWI659155B","US9835131B2"],"cc":["CA","CN","TW","US"]},{"y":"2014","d":"2014-12-12","t":"風力葉片裝置","c":"wind","ids":["CN205207046U"],"cc":["CN"]},{"y":"2014","d":"2014-12-25","t":"風力葉片裝置","c":"wind","ids":["CN205154497U","US10030629B2"],"cc":["CN","US"]},{"y":"2015","d":"2015-01-23","t":"發電機","c":"core","ids":["CN105827063A","DE102016200450A1","US20160218592A1"],"cc":["CN","DE","US"]},{"y":"2015","d":"2015-04-22","t":"流力葉片裝置","c":"water","ids":["CN106065840A","US20160312764A1"],"cc":["CN","US"]},{"y":"2015","d":"2015-10-22","t":"風力發電裝置","c":"wind","ids":["CN106609727A"],"cc":["CN"]},{"y":"2015","d":"2015-10-27","t":"流力發電裝置","c":"water","ids":["CN106612045A","US9866094B2"],"cc":["CN","US"]},{"y":"2015","d":"2015-11-05","t":"附導流殼的風力發電裝置","c":"wind","ids":["CN106677980A","JP2017089641A","US20170130697A1"],"cc":["CN","JP","US"]},{"y":"2015","d":"2015-11-13","t":"多層葉片式風力發電裝置","c":"wind","ids":["CA2946850A1","CN106704090A","CN206419159U","US20170138336A1"],"cc":["CA","CN","US"]},{"y":"2015","d":"2015-12-01","t":"波浪型發電裝置","c":"ocean","ids":["CN106812653A","US10253748B2"],"cc":["CN","US"]},{"y":"2016","d":"2016-01-11","t":"水力發電裝置","c":"water","ids":["CN106958504A","CN206495742U","US20170198677A1"],"cc":["CN","US"]},{"y":"2016","d":"2016-01-20","t":"水位差發電裝置","c":"water","ids":["CN206513501U"],"cc":["CN"]},{"y":"2016","d":"2016-03-08","t":"流力葉片裝置","c":"water","ids":["CN107165764A","US10378503B2"],"cc":["CN","US"]},{"y":"2016","d":"2016-03-11","t":"流力葉片設備","c":"wind","ids":["CN107178467A","CN206860359U","DE202017001281U1","US20170260964A1"],"cc":["CN","DE","US"]},{"y":"2016","d":"2016-05-27","t":"水力發電設備","c":"water","ids":["CN107435612A","US9797107B1"],"cc":["CN","US"]},{"y":"2016","d":"2016-08-23","t":"流力葉片裝置","c":"water","ids":["CN107762707A","JP2018031374A","TW201807305A","US10393087B2"],"cc":["CN","JP","TW","US"]},{"y":"2017","d":"2017-02-06","t":"風力發電用葉片裝置","c":"wind","ids":["TW201829908A","US10309370B2"],"cc":["TW","US"]},{"y":"2017","d":"2017-02-17","t":"水庫分段減壓清淤設備","c":"dam","ids":["CN108457239A","CN207749474U","TW201831758A","US10233602B2","US20180238008A1"],"cc":["CN","TW","US"]},{"y":"2017","d":"2017-03-30","t":"風力發電用葉片裝置","c":"wind","ids":["CN108661855A","CN206655769U"],"cc":["CN"]},{"y":"2017","d":"2017-03-31","t":"石墨烯製造裝置與方法","c":"mat","ids":["CN108689401A","CN208394795U","JP2018172789A","TW201837224A","US20180282162A1"],"cc":["CN","JP","TW","US"]},{"y":"2017","d":"2017-05-17","t":"流力發電用葉片裝置","c":"water","ids":["DE102018207673A1","TW201901028A","US10550822B2"],"cc":["DE","TW","US"]},{"y":"2017","d":"2017-06-14","t":"防砂流道系統","c":"dam","ids":["CN109083090A","CN207597340U","JP2019002270A","TW201905286A","US20180363262A1"],"cc":["CN","JP","TW","US"]},{"y":"2017","d":"2017-06-22","t":"流力發電用葉片裝置","c":"water","ids":["CN109113911A","CN206874423U"],"cc":["CN"]},{"y":"2017","d":"2017-07-17","t":"可升降的風力發電設備","c":"wind","ids":["PH12018000195A1","TW201908599A"],"cc":["PH","TW"]},{"y":"2017","d":"2017-11-08","t":"清淤攪拌裝置","c":"dam","ids":["TW201918609A","US11673105B2"],"cc":["TW","US"]},{"y":"2017","d":"2017-11-17","t":"清淤攪拌裝置","c":"dam","ids":["CN109797705A","CN207512687U"],"cc":["CN"]},{"y":"2018","d":"2018-07-27","t":"風力葉片裝置","c":"wind","ids":["TW202007854A","TWM572928U"],"cc":["TW"]},{"y":"2018","d":"2018-08-06","t":"風力葉片裝置","c":"wind","ids":["CN110805518A","CN208816271U"],"cc":["CN"]},{"y":"2018","d":"2018-08-28","t":"波浪發電系統","c":"ocean","ids":["CN110863938A","TW202009367A","TWM573795U","US11346319B2"],"cc":["CN","TW","US"]},{"y":"2018","d":"2018-10-08","t":"集風裝置","c":"wind","ids":["TW202014599A","TWM577453U"],"cc":["TW"]},{"y":"2018","d":"2018-10-31","t":"集風裝置","c":"wind","ids":["TW202018176A","TWM578738U"],"cc":["TW"]},{"y":"2019","d":"2019-03-12","t":"葉片裝置","c":"wind","ids":["TW202033883A","TWM593465U"],"cc":["TW"]},{"y":"2019","d":"2019-05-08","t":"葉片裝置","c":"wind","ids":["TWI843726B","TWM595163U"],"cc":["TW"]},{"y":"2019","d":"2019-07-12","t":"流力葉片裝置","c":"water","ids":["TWI793349B","TWM590192U"],"cc":["TW"]},{"y":"2020","d":"2020-03-19","t":"配置於排風口外的風力機結構","c":"wind","ids":["TW202136641A","TWM600797U"],"cc":["TW"]},{"y":"2020","d":"2020-07-02","t":"流力葉片改良","c":"wind","ids":["TWI861145B","TWM602171U"],"cc":["TW"]},{"y":"2021","d":"2021-02-17","t":"改良之葉輪彎道","c":"wind","ids":["CN114941603A","TW202233963A","TWM618023U","US20220260052A1"],"cc":["CN","TW","US"]},{"y":"2022","d":"2022-03-21","t":"棚架系統","c":"sun","ids":["TW202338272A","TWM628854U"],"cc":["TW"]},{"y":"2022","d":"2022-09-07","t":"流力發電設備","c":"wind","ids":["TW202411530A","TWM635492U"],"cc":["TW"]},{"y":"2022","d":"2022-10-28","t":"流力風箏發電系統","c":"ocean","ids":["TW202417737A"],"cc":["TW"]}];
+const DOM = {
+  wind:{g:"風",name:"風力",en:"WIND",h:"讓弱風、亂風、廢風也能發電",
+    plain:"大型風機需要強風、高塔和龐大投資，台灣很多地方的風「不夠大、方向又亂」。他的葉片和集風設計，就是為這種風而生。",
+    prob:"傳統風機在低風速、亂流的城市與鄉村幾乎轉不動；颱風時又容易損壞。",
+    how:"集風板與導風板把風收攏；葉杯陣列與可開闔格柵葉片提升效率；塔架可升降避颱；排風口外加裝風機，回收工廠與冷卻塔吹出的廢風。",
+    who:"工廠、屋頂、偏鄉與離島、颱風頻繁的地區。",sdg:["SDG 7 可負擔的潔淨能源","SDG 11 永續城市","SDG 13 氣候行動"]},
+  water:{g:"水",name:"水力",en:"RIVER",h:"不用蓋水壩的小水力",
+    plain:"河川、灌溉渠、水管裡的水每天都在流。他的流力葉片可以直接放進水流裡發電，不必攔河築壩、不必淹沒村落。",
+    prob:"大型水壩衝擊生態、選址困難；而遍布各地的小水流長期沒被利用。",
+    how:"專為水流設計的葉片模組、導流擋板與水位差發電裝置，讓低落差、低流速的水也能推動發電機。",
+    who:"農村灌溉系統、山區部落、自來水與污水處理廠。",sdg:["SDG 7 可負擔的潔淨能源","SDG 6 淨水與衛生"]},
+  ocean:{g:"海",name:"海洋",en:"OCEAN",h:"把台灣四周的海變成電廠",
+    plain:"台灣東邊就是全世界最強的洋流之一——黑潮，四面還有不停的海浪。他設計了能在海上穩住、颱風時能沉下去避險的發電平台。",
+    prob:"海洋能能量巨大，但設備難固定、怕風浪、維修困難。",
+    how:"用風帆抵銷洋流漂移的發電船、以船隻為浮體的波浪發電系統、大浪時可沉入水下的作業平台，以及水中的流力風箏。",
+    who:"離島與漁港、海洋產業、需要穩定基載電力的電網。",sdg:["SDG 7 可負擔的潔淨能源","SDG 14 保育海洋生態"]},
+  dam:{g:"淤",name:"水庫清淤",en:"RESERVOIR",h:"延長水庫的壽命，守住大家的飲用水",
+    plain:"颱風一來，大量泥沙沖進水庫，台灣很多水庫的有效容量一年比一年少。清淤又貴又耗電。",
+    prob:"水庫淤積讓蓄水量下降、缺水風險升高；傳統清淤成本高、管線容易被泥沙磨壞。",
+    how:"分段減壓讓淤泥逐段排出、用水流自己帶動的攪拌裝置鬆動淤泥、在管道內加裝耐磨阻砂件延長管線壽命。",
+    who:"全台灣的用水人口、農業灌溉、水利單位。",sdg:["SDG 6 淨水與衛生","SDG 9 基礎建設","SDG 13 氣候行動"]},
+  sun:{g:"光",name:"農電共生",en:"SOLAR",h:"棚頂發電，棚下照樣長作物",
+    plain:"太陽能板常被批評「搶走農地的陽光」。他的棚架在採光口加裝反射裝置，把陽光反射到棚下，讓發電和種植可以並存。",
+    prob:"光電與農業爭地，棚下作物常因日照不足而減產。",
+    how:"頂架同時設置太陽能板安裝口與採光口，並以反射裝置把光導入棚下。",
+    who:"農民、養殖業者、希望兼顧糧食與能源的鄉鎮。",sdg:["SDG 2 消除飢餓","SDG 7 可負擔的潔淨能源"]},
+  mat:{g:"碳",name:"新材料",en:"GRAPHENE",h:"一體成型的立體石墨烯",
+    plain:"石墨烯導電、導熱又強韌，但很難做成立體形狀。他的方法是在沉積過程中旋轉基體，直接長出立體結構。",
+    prob:"石墨烯多半只能做成平面薄膜，應用受限。",
+    how:"化學氣相沉積過程中相對旋轉基體膜，讓石墨烯沉積成一體成型的立體結構體。",
+    who:"電池與儲能、散熱元件、新材料產業。",sdg:["SDG 9 產業創新","SDG 7 可負擔的潔淨能源"]},
+  core:{g:"電",name:"發電核心",en:"GENERATOR",h:"從葉片做到發電機",
+    plain:"不只設計「會轉的東西」，他也自己設計把轉動變成電的發電機，讓整套系統可以自己掌握。",
+    prob:"小型再生能源設備若依賴通用發電機，效率與成本都難最佳化。",
+    how:"針對流體驅動、低轉速情境設計的發電機結構，並在台灣、中國、美國、德國申請。",
+    who:"所有中小型風力與水力設備的製造商。",sdg:["SDG 7 可負擔的潔淨能源","SDG 9 產業創新"]}
+};
+const ORDER=["wind","water","ocean","dam","sun","mat","core"];
+const count=k=>FAM.filter(f=>f.c===k).length;
+const docs=k=>FAM.filter(f=>f.c===k).reduce((a,f)=>a+f.ids.length,0);
+const CCN={TW:"台",CN:"中",US:"美",JP:"日",DE:"德",CA:"加",PH:"菲"};
+
+// fields
+const fl=document.getElementById('fieldList');
+fl.innerHTML=ORDER.map(k=>{const d=DOM[k];return `
+<article class="field rv">
+  <div class="glyph" aria-hidden="true">${d.g}<span>${d.en}</span></div>
+  <div><h3>${d.name}：${d.h}</h3><p class="plain">${d.plain}</p><div class="sdg">${d.sdg.map(s=>`<span>${s}</span>`).join('')}</div></div>
+  <dl><dt>解決問題</dt><dd>${d.prob}</dd><dt>他的做法</dt><dd>${d.how}</dd><dt>造福誰</dt><dd>${d.who}</dd></dl>
+  <div class="count"><div class="num">${count(k)}</div><div class="cap">個技術家族 · ${docs(k)} 份文件</div><button type="button" data-go="${k}">看這些專利 →</button></div>
+</article>`}).join('');
+
+// archive
+const chips=document.getElementById('chips'), tb=document.getElementById('ptbody');
+let cur='all';
+function renderChips(){
+  const items=[['all','全部',FAM.length],...ORDER.map(k=>[k,DOM[k].name,count(k)])];
+  chips.innerHTML=items.map(([k,n,c])=>`<button type="button" class="chip" data-k="${k}" aria-pressed="${k===cur}">${n}<span class="c">${c}</span></button>`).join('')+`<span class="meta" id="meta"></span>`;
+}
+function renderRows(){
+  const rows=FAM.filter(f=>cur==='all'||f.c===cur).slice().reverse();
+  tb.innerHTML=rows.map(f=>`<tr><td class="d">${f.d}</td><td class="t">${f.t}</td><td class="dom hide-s">${DOM[f.c].name}</td><td class="hide-s">${f.cc.map(c=>`<span class="cc" title="${c}">${CCN[c]||c}</span>`).join('')}</td><td class="ids">${f.ids.map(i=>`<a href="https://patents.google.com/patent/${i}" target="_blank" rel="noopener">${i}</a>`).join(' ')}</td></tr>`).join('');
+  const n=rows.reduce((a,f)=>a+f.ids.length,0);
+  document.getElementById('meta').textContent=`${rows.length} 個家族 · ${n} 份文件`;
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.k;renderChips();renderRows();});
+fl.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;cur=b.dataset.go;renderChips();renderRows();document.getElementById('archive').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
+renderChips();renderRows();
+
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// rotor: spins with scroll velocity
+(()=>{const r=document.getElementById('rotor');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+let a=0,v=.6,last=scrollY;
+addEventListener('scroll',()=>{v=Math.min(v+Math.abs(scrollY-last)*.08,24);last=scrollY},{passive:true});
+(function f(){a=(a+v)%360;v=Math.max(.6,v*.95);r.style.transform=`rotate(${a}deg)`;requestAnimationFrame(f)})();})();
+
+</script>
+</body>
+</html>
